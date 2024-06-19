@@ -1,0 +1,1 @@
+Discover [Analytika](https://analytika.com/), the building analytics platform that not only maximizes cost-efficiency but streamlines your team's workload effortlessly. Our proven system goes beyond skepticism, delivering real and tangible results, making it an indispensable asset for your organization's priorities, even when your team seems to have it all covered.
